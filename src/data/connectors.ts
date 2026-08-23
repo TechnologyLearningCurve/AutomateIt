@@ -1,0 +1,25 @@
+import type { Connector } from '@/types/iam'
+
+export const connectors: Connector[] = [
+  { id: 'con-001', appId: 'email', type: 'SCIM', health: 'healthy', lastSync: '2026-08-12T09:40:00Z', successRate: 99.6, retryCount: 0, status: 'active' },
+  { id: 'con-002', appId: 'slack', type: 'SCIM', health: 'healthy', lastSync: '2026-08-12T09:39:00Z', successRate: 99.1, retryCount: 0, status: 'active' },
+  { id: 'con-003', appId: 'hris', type: 'API', health: 'healthy', lastSync: '2026-08-12T09:41:00Z', successRate: 100, retryCount: 0, status: 'active' },
+  { id: 'con-004', appId: 'intranet', type: 'SAML', health: 'healthy', lastSync: '2026-08-12T09:38:00Z', successRate: 98.7, retryCount: 0, status: 'active' },
+  { id: 'con-005', appId: 'vpn', type: 'API', health: 'degraded', lastSync: '2026-08-12T09:20:00Z', successRate: 94.2, retryCount: 3, status: 'active' },
+  { id: 'con-006', appId: 'badge', type: 'Playbook', health: 'healthy', lastSync: '2026-08-12T08:50:00Z', successRate: 97.5, retryCount: 0, status: 'active' },
+  { id: 'con-007', appId: 'github', type: 'SCIM', health: 'degraded', lastSync: '2026-08-12T09:00:00Z', successRate: 91.3, retryCount: 5, status: 'error' },
+  { id: 'con-008', appId: 'jira', type: 'SCIM', health: 'healthy', lastSync: '2026-08-12T09:35:00Z', successRate: 99.4, retryCount: 0, status: 'active' },
+  { id: 'con-009', appId: 'confluence', type: 'SCIM', health: 'healthy', lastSync: '2026-08-12T09:34:00Z', successRate: 99.0, retryCount: 0, status: 'active' },
+  { id: 'con-010', appId: 'ide', type: 'Playbook', health: 'healthy', lastSync: '2026-08-12T09:10:00Z', successRate: 100, retryCount: 0, status: 'active' },
+  { id: 'con-011', appId: 'aws-dev', type: 'SCIM', health: 'healthy', lastSync: '2026-08-12T09:36:00Z', successRate: 99.8, retryCount: 0, status: 'active' },
+  { id: 'con-012', appId: 'cicd', type: 'Playbook', health: 'healthy', lastSync: '2026-08-12T09:15:00Z', successRate: 98.2, retryCount: 0, status: 'active' },
+  { id: 'con-013', appId: 'testrail', type: 'SCIM', health: 'healthy', lastSync: '2026-08-12T09:30:00Z', successRate: 99.5, retryCount: 0, status: 'active' },
+  { id: 'con-014', appId: 'staging', type: 'API', health: 'healthy', lastSync: '2026-08-12T09:25:00Z', successRate: 96.8, retryCount: 1, status: 'active' },
+  { id: 'con-015', appId: 'postman', type: 'SCIM', health: 'healthy', lastSync: '2026-08-12T08:45:00Z', successRate: 99.0, retryCount: 0, status: 'active' },
+  { id: 'con-016', appId: 'looker', type: 'SCIM', health: 'healthy', lastSync: '2026-08-12T09:28:00Z', successRate: 99.7, retryCount: 0, status: 'active' },
+  { id: 'con-017', appId: 'amplitude', type: 'SCIM', health: 'healthy', lastSync: '2026-08-12T09:22:00Z', successRate: 99.3, retryCount: 0, status: 'active' },
+  { id: 'con-018', appId: 'miro', type: 'SAML', health: 'healthy', lastSync: '2026-08-12T09:12:00Z', successRate: 98.9, retryCount: 0, status: 'active' },
+  { id: 'con-019', appId: 'aws-prod', type: 'SAML', health: 'healthy', lastSync: '2026-08-12T09:37:00Z', successRate: 99.9, retryCount: 0, status: 'active' },
+  { id: 'con-020', appId: 'k8s-prod', type: 'API', health: 'down', lastSync: '2026-08-12T07:55:00Z', successRate: 88.4, retryCount: 9, status: 'error' },
+  { id: 'con-021', appId: 'exec', type: 'SAML', health: 'healthy', lastSync: '2026-08-12T09:05:00Z', successRate: 100, retryCount: 0, status: 'active' },
+]
